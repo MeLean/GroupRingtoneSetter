@@ -16,8 +16,10 @@ class LocalizationResourceParityTest {
 
         val defaultStrings = readStringNames(File(resourceRoot, "values/strings.xml"))
         val supportedLocales = listOf(
+            "values-b+es+419",
             "values-bg",
             "values-de",
+            "values-es",
             "values-fr",
             "values-hi",
             "values-it",

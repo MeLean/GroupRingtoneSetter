@@ -16,8 +16,10 @@
 - Add new user-facing text to string resources.
 - Translate every new string in all supported locales:
   - `values`
+  - `values-b+es+419`
   - `values-bg`
   - `values-de`
+  - `values-es`
   - `values-fr`
   - `values-hi`
   - `values-it`

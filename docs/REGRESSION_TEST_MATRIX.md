@@ -18,7 +18,7 @@ behavior and repository state is asserted wherever the feature changes data.
 | Backup lock, export, preview, restore, permission | `BackupRestoreViewModelFlowTest`, archive and planner tests | Owned backup screen | Archive streams use real JVM ZIP streams |
 | Billing and ads | Billing message/diagnostic and ad policy tests | No-network billing/ad gateways | Google services remain release smoke items |
 | Local labels, mirror, preferences | Local store/recovery/mirror and preference tests | Fake repository journey | Encrypted store covered by Android startup |
-| Accessibility and localization | Accessibility text tests and resource parity | Action controls asserted through resources | Ten-locale rendering smoke |
+| Accessibility and localization | Accessibility text tests and resource parity | Action controls asserted through resources | Twelve-locale rendering smoke and Spanish regional fallback |
 
 ## Commands
 
